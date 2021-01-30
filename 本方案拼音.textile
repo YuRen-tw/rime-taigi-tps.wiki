@@ -38,7 +38,7 @@ h3. 拼音順序
 |_.       鼻化 + 韻腹 | @Ni@ @Na@ @No@ @Ne@ @NI@ @NU@ |
 |_.       韻腹 + 韻尾 | @iB@ @iD@ @uD@ @aB@ @aD@ @aG@ @oB@ @oG@ |
 |_.       介音 + 韻腹 | @iu@ @ia@ @iø@ @iU@ @ui@ @ua@ @ue@ @uI@ |
-|_. 鼻化 + 介音 + 韻腹 | @Niu@ @Nia@ @NiU@ @Nui@ @Nua@ @Nue@ @NuI@ |
+|_. 鼻化 + 介音 + 韻腹 | @Niu@ @Nia@ @Nio@ @NiU@ @Nui@ @Nua@ @Nue@ @NuI@ |
 |_. 介音 + 韻腹 + 韻尾 | @iaB@ @iaD@ @iaG@ @ioG@ @iøG@ @uaD@ @uaG@ |
 |_.          韻化子音 | @B@ @G@ |
 |_\2. 調號 | @1@ @2@ @3@ @4@ @5@ @7@ @8@ |
@@ -49,8 +49,8 @@ h3. 其他腔調特殊音
 
 這只是暫時規劃，目前字典中看不到這些音，輸入法方案也[*無法處理*]這些音。
 
-|_. 本方案拼音 | @Nio@ | @y@ | @yB@ | @yD@ | @Nyi@ | @Ø@ | @Øe@ | @E@ |
-|_. 台羅拼音 | ionn  | ir  | irm  | irn  | irinn | er  | ere  | ee  |
+|_. 本方案拼音 | @y@ | @yB@ | @yD@ | @Nyi@ | @Ø@ | @Øe@ | @E@ |
+|_. 台羅拼音 | ir | irm | irn | irinn | er | ere | ee |
 
 
 h2. 字母對照表
